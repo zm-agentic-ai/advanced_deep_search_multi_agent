@@ -4,7 +4,7 @@ This project implements a multi-agent research system that can handle complex re
 
 🚀 How to Set Up and Run
 1. Clone Repository
-git clone https://github.com/your-username/deep-research-agent.git
+git clone https://github.com/zm-agentic-ai/advanced_deep_search_multi_agent.git
 cd deep-research-agent
 
 2. Install Dependencies
